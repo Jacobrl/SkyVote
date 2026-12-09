@@ -23,7 +23,8 @@ planets table were read on 2026-12-09.
 - **`usno`**: Exact UTC times of the main phases for late October to mid
   December 2026, read from the API at
   `https://aa.usno.navy.mil/api/moon/phases/date?date=2026-10-20&nump=8`.
-  These times are in `js/calendar.js`. The API response does not state a
+  These times were in `js/calendar.js` until 2026-12-09, when the site
+  switched to calculating phases with `astronomy-engine`. The API response does not state a
   time zone, but the "Time Format" note on the USNO Moon Phases page says
   its times are in Universal Time (UTC). Confirmed 2026-11-20.
 - **`britannica`**: Short article by the Britannica editors, last revised
@@ -64,6 +65,7 @@ planets table were read on 2026-12-09.
 | `nws-gridpoints` | Gridpoints | National Weather Service | https://weather-gov.github.io/api/gridpoints |
 | `nws-terms` | Forecast Terms | National Weather Service | https://www.weather.gov/ppg/forecast_terms |
 | `astronomy-engine` | Astronomy Engine | Don Cross (GitHub: cosinekitty) | https://github.com/cosinekitty/astronomy |
+| `jpl-horizons` | Horizons System (API) | NASA Jet Propulsion Laboratory | https://ssd.jpl.nasa.gov/api/horizons.api |
 | `nasa-stargaze` | How to Find Good Places to Stargaze | NASA Science | https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/ |
 | `nps-stargaze` | Stargaze | National Park Service | https://www.nps.gov/subjects/nightskies/stargaze.htm |
 | `time-stargaze` | Best Destinations for Stargazing | TIME (from Travel + Leisure) | https://time.com/3817322/best-destinations-stargazing/ |
@@ -102,6 +104,11 @@ planets table were read on 2026-12-09.
   `astronomy.browser.min.js`. Functions planned for use: `Observer`,
   `SearchRiseSet`, `Horizon` (height above the horizon and direction) and
   `Illumination` (brightness). npm version checked: 2.1.19.
+  Moon phase times checked on 2026-12-09 against all 50 phases in 2026
+  from the USNO API (`https://aa.usno.navy.mil/api/moon/phases/year?year=2026`):
+  every phase name matched and every time was within 1.3 minutes. USNO
+  gives times to the minute, so a time shown on the site can differ from
+  USNO by 1 minute.
 - **`nasa-stargaze`**: Article by Preston Dyches (2021-07-28, page last
   updated 2026-11-09). Used for picking a dark spot, safety and access at
   night, and letting your eyes adjust. **Left out:** it names no places
@@ -117,3 +124,10 @@ planets table were read on 2026-12-09.
   in a browser that runs scripts) and
   https://www.lonelyplanet.com/articles/best-stargazing-usa (the site
   refused the request). Nothing from them is used.
+- **`jpl-horizons`**: Used to check the Tonight card's planet positions.
+  On 2026-12-09, Venus, Jupiter and Saturn as seen from Seattle (47.61,
+  -122.33) at 02:00, 06:00, 10:00 and 14:00 UTC on 2026-12-10 matched
+  Astronomy Engine to within 0.01 degrees whenever the planet was above
+  the horizon. Below the horizon the two differ by up to about 0.4
+  degrees because they bend light differently there, which does not
+  affect the card.

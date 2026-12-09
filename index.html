@@ -3,40 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SkyVote: November 2026 Moon Calendar</title>
-  <meta name="description" content="A calendar of the Moon's phases for November 2026.">
+  <title>SkyVote: Tonight over Seattle</title>
+  <meta name="description" content="Which planets you can see tonight from Seattle, when to look, and this month's Moon phases.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <p class="brand">SkyVote</p>
-    <h1>The Moon in November 2026</h1>
-    <p class="lede">Each day shows what the Moon looks like that night. All dates and times are in UTC. Hover over or tab to a day to learn about its phase.</p>
-  </header>
+  <div class="wrap">
+    <header>
+      <p class="wordmark">SkyVote</p>
+      <h1>Tonight over Seattle</h1>
+      <p class="summary" id="summary">
+        <noscript>This page needs JavaScript to work out where the planets and the Moon are.</noscript>
+      </p>
+    </header>
 
-  <main>
-    <section aria-labelledby="calendar-title">
-      <h2 id="calendar-title" class="visually-hidden">November 2026 calendar</h2>
-      <div class="calendar" id="calendar">
-        <noscript>
-          <p>This calendar needs JavaScript to show the Moon's phases.</p>
-        </noscript>
-      </div>
-    </section>
-  </main>
+    <main>
+      <section class="night" aria-labelledby="night-title">
+        <h2 id="night-title" class="visually-hidden">When each planet is up tonight</h2>
+        <div class="band" aria-hidden="true">
+          <div class="band-sky"></div>
+          <div class="ends"><span id="dusk"></span><span id="dawn"></span></div>
+        </div>
+        <ul class="rows" id="rows"></ul>
+        <div class="hours" id="hours" aria-hidden="true"></div>
+        <p class="quiet" id="quiet"></p>
 
-  <footer class="site-footer">
-    <p>
-      Phase dates and times:
-      <a href="https://aa.usno.navy.mil/data/MoonPhases">US Naval Observatory, Phases of the Moon</a>.
-    </p>
-    <p>
-      Phase explanations are written in our own words, based on
-      <a href="https://www.britannica.com/science/lunar-phases">Britannica, Lunar phase</a>.
-    </p>
-    <p>No cookies. No tracking.</p>
-  </footer>
+        <details class="tips">
+          <summary>Tips for a good view</summary>
+          <ul>
+            <li>Get away from city lights. Getting at least 20 to 30 miles out of town is key.</li>
+            <li>Pick higher ground with an open view all around, like a meadow or lake shore.</li>
+            <li>Make sure you are allowed to be there after dark, and visit in daylight first.</li>
+            <li>Give your eyes half an hour to adjust, and use a red light instead of a white one.</li>
+          </ul>
+          <p>
+            Based on
+            <a href="https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/">NASA</a>
+            and the
+            <a href="https://www.nps.gov/subjects/nightskies/stargaze.htm">National Park Service</a>.
+          </p>
+        </details>
+      </section>
 
+      <section class="month" aria-labelledby="month-title">
+        <div>
+          <h2 id="month-title">This month's nights</h2>
+          <ul class="legend" id="legend" aria-label="Planet colours"></ul>
+          <div id="calendar"></div>
+        </div>
+        <aside class="panel" id="panel" aria-live="polite"></aside>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Planet positions and Moon phase times: calculated with
+        <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a>,
+        checked against
+        <a href="https://ssd.jpl.nasa.gov/horizons/">NASA JPL Horizons</a>
+        and the
+        <a href="https://aa.usno.navy.mil/data/MoonPhases">US Naval Observatory</a>.
+      </p>
+      <p>
+        Which planets you can see is based on
+        <a href="https://science.nasa.gov/solar-system/skywatching/planetary-alignments-and-planet-parades">NASA</a>
+        and the
+        <a href="https://aa.usno.navy.mil/faq/RST_defs">US Naval Observatory</a>.
+        Moon phase explanations are written in our own words, based on
+        <a href="https://www.britannica.com/science/lunar-phases">Britannica</a>.
+      </p>
+      <p>All times are Seattle time. No cookies. No tracking.</p>
+    </footer>
+  </div>
+
+  <script src="js/vendor/astronomy.browser.min.js"></script>
+  <script src="js/sky.js"></script>
+  <script src="js/tonight.js"></script>
   <script src="js/calendar.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

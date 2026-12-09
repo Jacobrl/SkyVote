@@ -33,18 +33,20 @@ What the first version of SkyVote must do. Phase one covers full moons only.
 
 Chosen by community vote. Uses a fixed default location for now so results can be checked for accuracy: Seattle, WA (47.61° N, 122.33° W, Pacific time).
 
-1. **Tonight card.** A card at the top of the calendar page listing all seven planets for tonight in Seattle, in plain words with no degrees or technical terms. For each planet it shows:
-   - whether you can see it with your naked eye tonight;
-   - whether you need a telescope (Uranus: very faint, telescope recommended; Neptune: needs a telescope);
-   - the best time to look, as a range of whole hours that falls inside the time it can be seen (for example "1:00am-3:00am", never a single time).
-   The card also has short general tips on where to go, with no specific places named: get away from city lights, find higher ground with an open view, make sure you are allowed to be there at night, and give your eyes time to adjust. Tips come from the knowledge base cards and credit their sources.
-   - *Done when:* the card shows all seven planets for tonight, and the results for a sample of nights match a cited source such as NASA or the US Naval Observatory.
-2. **Day panel.** Clicking a calendar day opens a panel with the same planet details for that night. It uses astronomy only, with no weather.
-   - *Done when:* the panel opens for any day with a mouse or keyboard, and works alongside the existing phase tooltips.
-3. **Weather on the Tonight card.** The card uses the cloud forecast from the National Weather Service (api.weather.gov) to say whether clouds are likely to block the view. It is labelled as a forecast and credits the source.
-   - *Done when:* the card shows tonight's cloud forecast with a credit, and still shows the astronomy results if the weather service fails to respond.
-4. **Planet data.** Planet positions are calculated in the browser with Astronomy Engine (MIT license), kept in the repo as a single file with no build tools.
-   - *Done when:* the library file is in the repo with its license, and its results for Seattle match a cited source.
+1. **Tonight view.** The top of the page answers "what can I see tonight?" at a glance, in plain words with no degrees or technical terms:
+   - one sentence saying how many planets you can see with your naked eye tonight, and whether the Moon is up;
+   - the night drawn as a band from when it gets dark to when it gets light, with one row per planet that is up: a faint bar for when it is up and a solid bar for the best time to look, as a range of whole hours that falls inside that time (for example "1:00am-3:00am", never a single time);
+   - Uranus and Neptune drawn as outlines and labelled "Telescope recommended" and "Needs a telescope";
+   - the Moon as its own row when it is up after dark;
+   - one line naming the planets not visible after dark tonight;
+   - short general tips on where to go, folded away until opened, with no specific places named. Tips credit their sources.
+   - *Done when:* the view shows every planet that is up tonight with its best time, and the results for a sample of nights match a cited source such as NASA or the US Naval Observatory.
+2. **Month calendar and night panel.** The calendar shows the current month in Seattle time. Each day shows the Moon's phase and one coloured dot per naked-eye planet up that night, with a colour key. Clicking a day shows that night in a panel: the Moon's phase with a short explanation, the time of the main phase if it happens that day, and each planet's best time to look. The panel replaces the old hover tooltips. It uses astronomy only, with no weather.
+   - *Done when:* any day can be picked with a mouse or keyboard, and its panel matches the Tonight view for tonight.
+3. **Weather on the Tonight view.** The view uses the cloud forecast from the National Weather Service (api.weather.gov) to say whether clouds are likely to block the view. It is labelled as a forecast and credits the source.
+   - *Done when:* the view shows tonight's cloud forecast with a credit, and still shows the astronomy results if the weather service fails to respond.
+4. **Sky data.** Planet positions and Moon phase times are calculated in the browser with Astronomy Engine (MIT license), kept in the repo as a single file with no build tools. All times are shown in Seattle time.
+   - *Done when:* the library file is in the repo with its license, planet positions for Seattle match NASA JPL Horizons, and Moon phase times match the US Naval Observatory.
 5. **Privacy update.** The privacy page says the visitor's browser asks the National Weather Service for the forecast, so that service sees the visitor's IP address. SkyVote itself still sets no cookies and collects no data.
    - *Done when:* the privacy page names the weather service and explains what it can see.
 
