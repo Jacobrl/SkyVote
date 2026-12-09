@@ -8,6 +8,7 @@
     return;
   }
   const tonight = renderTonight(now);
+  renderFullMoons(now);
   buildMonth(now);
   addWeather(tonight);
 })();

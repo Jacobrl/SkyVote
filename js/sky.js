@@ -219,3 +219,21 @@ function moonSvg(phaseName) {
 function colorStyle(name) {
   return `--c: var(--${name.toLowerCase()})`;
 }
+
+// Full Moons whose Seattle date falls in the given year. Times checked
+// against the US Naval Observatory for 2026 and 2027 (within 2 minutes).
+function fullMoonsInYear(year) {
+  const found = [];
+  let t = Astronomy.SearchMoonPhase(180, seattleAfternoon(year, 1, 1 - 3), 40);
+  while (t && seattleParts(t.date).year <= year) {
+    if (seattleParts(t.date).year === year) found.push(t.date);
+    t = Astronomy.SearchMoonPhase(180, t.AddDays(1), 40);
+  }
+  return found;
+}
+
+// The next full Moon after a moment.
+function nextFullMoon(now) {
+  const t = Astronomy.SearchMoonPhase(180, now, 40);
+  return t ? t.date : null;
+}

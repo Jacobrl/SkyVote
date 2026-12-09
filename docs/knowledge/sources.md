@@ -110,6 +110,10 @@ planets table were read on 2026-12-09.
   every phase name matched and every time was within 1.3 minutes. USNO
   gives times to the minute, so a time shown on the site can differ from
   USNO by 1 minute.
+  Full Moons checked the same day: all 12 in 2027 matched USNO within
+  1.2 minutes, and the site's 2026 list (13 full Moons, Seattle dates)
+  matched USNO's dates exactly. Three 2026 times show 1 minute later than
+  USNO (Jun 29, Aug 27, Nov 24).
 - **`nasa-stargaze`**: Article by Preston Dyches (2021-07-28, page last
   updated 2026-11-09). Used for picking a dark spot, safety and access at
   night, and letting your eyes adjust. **Left out:** it names no places
