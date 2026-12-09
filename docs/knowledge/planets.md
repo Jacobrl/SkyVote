@@ -110,3 +110,28 @@ eighths. Cloudy is seven eighths to all of the sky.
   `nws-api` gives percent, so the site converts between them. The percent
   ranges (0 to 12.5, 12.5 to 37.5, 37.5 to 62.5, 62.5 to 87.5, 87.5 to
   100) are our own arithmetic.
+
+## PL-12: How to pick a dark place to stargaze
+
+Get away from city lights: at least 20 to 30 miles from the city limits
+helps a lot. Higher ground helps, as does a spot with an open view all
+around, such as a meadow or lake shore, rather than a canyon or thick
+forest. If a city still glows on one side, face the other way.
+
+- Sources: nasa-stargaze
+
+## PL-13: Staying safe and legal at night
+
+Make sure you are allowed to be at the spot after dark, since private
+land is off limits and public land often has opening hours. Visit in
+daylight first, arrive before sunset, park well off the road, and watch
+for drop-offs, rocks and animals on the road.
+
+- Sources: nasa-stargaze
+
+## PL-14: Letting your eyes adjust
+
+Your eyes need half an hour or more to adjust to the dark. Use a red
+flashlight or headlamp, since white light undoes that adjustment.
+
+- Sources: nasa-stargaze, nps-stargaze

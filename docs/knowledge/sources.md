@@ -64,6 +64,9 @@ planets table were read on 2026-12-09.
 | `nws-gridpoints` | Gridpoints | National Weather Service | https://weather-gov.github.io/api/gridpoints |
 | `nws-terms` | Forecast Terms | National Weather Service | https://www.weather.gov/ppg/forecast_terms |
 | `astronomy-engine` | Astronomy Engine | Don Cross (GitHub: cosinekitty) | https://github.com/cosinekitty/astronomy |
+| `nasa-stargaze` | How to Find Good Places to Stargaze | NASA Science | https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/ |
+| `nps-stargaze` | Stargaze | National Park Service | https://www.nps.gov/subjects/nightskies/stargaze.htm |
+| `time-stargaze` | Best Destinations for Stargazing | TIME (from Travel + Leisure) | https://time.com/3817322/best-destinations-stargazing/ |
 
 ### Notes on each planets source
 
@@ -99,3 +102,18 @@ planets table were read on 2026-12-09.
   `astronomy.browser.min.js`. Functions planned for use: `Observer`,
   `SearchRiseSet`, `Horizon` (height above the horizon and direction) and
   `Illumination` (brightness). npm version checked: 2.1.19.
+- **`nasa-stargaze`**: Article by Preston Dyches (2021-07-28, page last
+  updated 2026-11-09). Used for picking a dark spot, safety and access at
+  night, and letting your eyes adjust. **Left out:** it names no places
+  in Washington State.
+- **`nps-stargaze`**: Page last updated 2025-07-24. Used for red lights
+  and letting your eyes adjust. Lists Olympic National Park under
+  Washington, without the mark it uses for certified dark sky places.
+  **Left out:** its parks in other states.
+- **`time-stargaze`**: Article by Lindsey Olander (2015-04-28). **Left
+  out:** all of it. None of its 12 places are in Washington State or the
+  Pacific Northwest.
+- **Could not read:** https://www.darkskymap.com/ (the page only loads
+  in a browser that runs scripts) and
+  https://www.lonelyplanet.com/articles/best-stargazing-usa (the site
+  refused the request). Nothing from them is used.

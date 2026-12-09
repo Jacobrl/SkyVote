@@ -33,7 +33,11 @@ What the first version of SkyVote must do. Phase one covers full moons only.
 
 Chosen by community vote. Uses a fixed default location for now so results can be checked for accuracy: Seattle, WA (47.61° N, 122.33° W, Pacific time).
 
-1. **Tonight card.** A card at the top of the calendar page listing all seven planets for tonight in Seattle: whether each can be seen with the naked eye, and the best time to look. Uranus is labelled as very faint, with a telescope recommended. Neptune is labelled as needing a telescope.
+1. **Tonight card.** A card at the top of the calendar page listing all seven planets for tonight in Seattle, in plain words with no degrees or technical terms. For each planet it shows:
+   - whether you can see it with your naked eye tonight;
+   - whether you need a telescope (Uranus: very faint, telescope recommended; Neptune: needs a telescope);
+   - the best time to look, as a range of whole hours that falls inside the time it can be seen (for example "1:00am-3:00am", never a single time).
+   The card also has short general tips on where to go, with no specific places named: get away from city lights, find higher ground with an open view, make sure you are allowed to be there at night, and give your eyes time to adjust. Tips come from the knowledge base cards and credit their sources.
    - *Done when:* the card shows all seven planets for tonight, and the results for a sample of nights match a cited source such as NASA or the US Naval Observatory.
 2. **Day panel.** Clicking a calendar day opens a panel with the same planet details for that night. It uses astronomy only, with no weather.
    - *Done when:* the panel opens for any day with a mouse or keyboard, and works alongside the existing phase tooltips.
@@ -44,9 +48,15 @@ Chosen by community vote. Uses a fixed default location for now so results can b
 5. **Privacy update.** The privacy page says the visitor's browser asks the National Weather Service for the forecast, so that service sees the visitor's IP address. SkyVote itself still sets no cookies and collects no data.
    - *Done when:* the privacy page names the weather service and explains what it can see.
 
-**To confirm with a source:** what counts as "visible to the naked eye" (how high above the horizon, how dark the sky, how bright the planet).
+**How the site decides "you can see it tonight"** (used behind the scenes, never shown to visitors):
+- the sky is dark enough: the Sun is at least 6 degrees below the horizon (end of civil twilight, per the US Naval Observatory);
+- the planet is high enough: at least 10 degrees above the horizon (per NASA);
+- it is one of the five planets NASA lists as visible without a telescope: Mercury, Venus, Mars, Jupiter or Saturn;
+- on the Tonight card only, the sky is not too cloudy: less than about 5/8 covered, the National Weather Service's "mostly cloudy" line.
 
-**Not in this feature:** the visitor's own location (comes later), weather on calendar days other than tonight, and a sky map.
+These thresholds are our own choice, built from the sources above. They are not a single official definition.
+
+**Not in this feature:** the visitor's own location (comes later), weather on calendar days other than tonight, a sky map, and naming specific stargazing spots.
 
 ## Out of scope for launch
 
