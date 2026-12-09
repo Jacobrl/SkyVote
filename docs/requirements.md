@@ -33,7 +33,7 @@ What the first version of SkyVote must do. Phase one covers full moons only.
 
 Chosen by community vote. Uses a fixed default location for now so results can be checked for accuracy: Seattle, WA (47.61° N, 122.33° W, Pacific time).
 
-1. **Tonight card.** A card at the top of the calendar page listing all seven planets for tonight in Seattle: whether each can be seen with the naked eye, and the best time to look. Uranus and Neptune are labelled as needing binoculars or a telescope.
+1. **Tonight card.** A card at the top of the calendar page listing all seven planets for tonight in Seattle: whether each can be seen with the naked eye, and the best time to look. Uranus is labelled as very faint, with a telescope recommended. Neptune is labelled as needing a telescope.
    - *Done when:* the card shows all seven planets for tonight, and the results for a sample of nights match a cited source such as NASA or the US Naval Observatory.
 2. **Day panel.** Clicking a calendar day opens a panel with the same planet details for that night. It uses astronomy only, with no weather.
    - *Done when:* the panel opens for any day with a mouse or keyboard, and works alongside the existing phase tooltips.

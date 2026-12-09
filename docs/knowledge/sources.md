@@ -79,7 +79,7 @@ planets table were read on 2026-12-09.
   degrees below the horizon) and the limits on rise and set accuracy.
 - **`nws-api`**: Used to plan the Tonight card's weather. No API key is
   needed today, but the page says one will be required in the future. It
-  asks apps to identify themselves with a User-Agent. Its data is open and
+  requires apps to identify themselves with a User-Agent. Its data is open and
   free to use. The rate limit is not published. Checked on 2026-12-09 that
   it allows calls from any website (`access-control-allow-origin: *`) and
   that Seattle (47.61, -122.33) maps to grid `SEW/125,68`, time zone
@@ -94,8 +94,8 @@ planets table were read on 2026-12-09.
   of the sky, that each one means.
 - **`astronomy-engine`**: The library planned for planet positions.
   MIT license (checked in its `LICENSE` file). Its README says results
-  are accurate to within 1 arcminute and are tested against the US Naval
-  Observatory's NOVAS software and NASA JPL Horizons. Its browser file is
+  are accurate to within 1 arcminute and are tested against NOVAS, JPL
+  Horizons and other ephemeris data. Its browser file is
   `astronomy.browser.min.js`. Functions planned for use: `Observer`,
   `SearchRiseSet`, `Horizon` (height above the horizon and direction) and
   `Illumination` (brightness). npm version checked: 2.1.19.

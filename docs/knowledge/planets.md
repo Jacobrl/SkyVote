@@ -6,8 +6,7 @@ listed in `sources.md`.
 ## PL-01: Five planets you can see with your eyes alone
 
 Mercury, Venus, Mars, Jupiter and Saturn can all be seen without
-binoculars or a telescope. Binoculars or a telescope give a better view,
-but they are not needed to spot them.
+binoculars or a telescope.
 
 - Sources: nasa-planets
 
@@ -43,10 +42,9 @@ block the view near the horizon.
 
 ## PL-05: Mercury is the hardest to catch
 
-Mercury goes around the Sun in only 88 days and always stays close to it
-in our sky. It can only be seen low near the horizon, just after sunset
-or just before sunrise, and only for a few days to a couple of weeks at a
-time.
+Mercury goes around the Sun in only 88 days. It can only be seen low
+near the horizon, just after sunset or just before sunrise, and only for
+a few days to a couple of weeks at a time.
 
 - Sources: nasa-planets, jpl-planets
 
@@ -68,7 +66,7 @@ and because we sit inside that plane, we see it edge-on as a line.
 
 ## PL-08: Telling the bright planets apart
 
-Venus and Jupiter are the two brightest planets and are usually easy to
+Venus and Jupiter are the two brightest planets and can be easy to
 find. Saturn is also fairly bright, and Mars stands out with a reddish
 color.
 
@@ -96,8 +94,8 @@ bends light by different amounts each night. Hills, mountains and how
 high up you stand can shift the times even more.
 
 - Sources: usno-rst
-- Note: the source describes this for the Sun. The same limits apply to
-  any computed rise or set time.
+- Note: the source describes this for sunrise and sunset. It does not
+  say whether planet rise and set times have the same limits.
 
 ## PL-11: What forecast words mean for clouds
 
