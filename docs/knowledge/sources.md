@@ -1,7 +1,10 @@
 # Sources
 
 Every website used for SkyVote. Cards in this folder cite these IDs.
-All pages were read on 2026-11-20.
+Pages in the Moon phases table were read on 2026-11-20. Pages in the
+planets table were read on 2026-12-09.
+
+## Moon phases
 
 | ID | Title | Publisher | URL |
 |---|---|---|---|
@@ -49,3 +52,50 @@ All pages were read on 2026-11-20.
   waxing and waning meanings, earthshine and the Moon's effect on tides
   and Earth's tilt. **Left out:** viewer comments below the video, which
   are not reviewed.
+
+## Planets
+
+| ID | Title | Publisher | URL |
+|---|---|---|---|
+| `nasa-planets` | Planetary Alignments and Planet Parades | NASA Science | https://science.nasa.gov/solar-system/skywatching/planetary-alignments-and-planet-parades |
+| `jpl-planets` | Find Planets in the Sky | NASA Jet Propulsion Laboratory | https://www.jpl.nasa.gov/edu/resources/project/find-planets-in-the-sky/ |
+| `usno-rst` | Rise, Set, and Twilight Definitions | US Naval Observatory | https://aa.usno.navy.mil/faq/RST_defs |
+| `nws-api` | API Web Service | National Weather Service | https://www.weather.gov/documentation/services-web-api |
+| `nws-gridpoints` | Gridpoints | National Weather Service | https://weather-gov.github.io/api/gridpoints |
+| `nws-terms` | Forecast Terms | National Weather Service | https://www.weather.gov/ppg/forecast_terms |
+| `astronomy-engine` | Astronomy Engine | Don Cross (GitHub: cosinekitty) | https://github.com/cosinekitty/astronomy |
+
+### Notes on each planets source
+
+- **`nasa-planets`**: Article by Preston Dyches (2025-02-04, page last
+  updated 2025-02-28). Used for the five naked-eye planets, Uranus and
+  Neptune needing a telescope, how high a planet must be, Mercury's short
+  viewing windows and the ecliptic.
+- **`jpl-planets`**: Student project guide (last updated 2024-09-27).
+  Used for Uranus and Neptune, Mercury near sunset, planets that are only
+  up in daytime, and the brightest planets. **Left out:** the hands-on
+  activity steps.
+- **`usno-rst`**: Used for the three twilight stages (Sun 6, 12 and 18
+  degrees below the horizon) and the limits on rise and set accuracy.
+- **`nws-api`**: Used to plan the Tonight card's weather. No API key is
+  needed today, but the page says one will be required in the future. It
+  asks apps to identify themselves with a User-Agent. Its data is open and
+  free to use. The rate limit is not published. Checked on 2026-12-09 that
+  it allows calls from any website (`access-control-allow-origin: *`) and
+  that Seattle (47.61, -122.33) maps to grid `SEW/125,68`, time zone
+  `America/Los_Angeles`.
+- **`nws-gridpoints`**: Used for the `skyCover` forecast layer: the
+  percent of the sky covered by cloud. Each value covers a time range
+  (start time plus a length, such as `PT1H`). Equal values next to each
+  other are merged into one longer range, and a value can be `null`. The
+  live data on 2026-12-09 gave the unit as `wmoUnit:percent`.
+- **`nws-terms`**: Used for the forecast sky words (clear, mostly clear,
+  partly cloudy, mostly cloudy, cloudy) and the cloud amounts, in eighths
+  of the sky, that each one means.
+- **`astronomy-engine`**: The library planned for planet positions.
+  MIT license (checked in its `LICENSE` file). Its README says results
+  are accurate to within 1 arcminute and are tested against the US Naval
+  Observatory's NOVAS software and NASA JPL Horizons. Its browser file is
+  `astronomy.browser.min.js`. Functions planned for use: `Observer`,
+  `SearchRiseSet`, `Horizon` (height above the horizon and direction) and
+  `Illumination` (brightness). npm version checked: 2.1.19.
