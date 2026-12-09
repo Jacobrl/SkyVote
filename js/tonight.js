@@ -4,25 +4,45 @@
 
 const COUNT_WORDS = ["No", "One", "Two", "Three", "Four", "Five"];
 
+// "Mars", "Mars and Venus", "Mars, Venus and Saturn".
+function listWords(items) {
+  return items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+}
+
+// The sentence at the top. "hidden" lists naked-eye planets that clouds
+// will likely hide (filled in once the cloud forecast arrives).
+function updateSummary(tonight, hidden) {
+  const up = tonight.planets.filter((p) => p.nakedEye && p.up);
+  const clear = up.filter((p) => !hidden.includes(p.name));
+  const plural = (n) => (n === 1 ? "planet" : "planets");
+  let text;
+  if (clear.length === up.length) {
+    text = `<strong>${COUNT_WORDS[up.length]} ${plural(up.length)}</strong> you can see with your eyes tonight.`;
+  } else if (clear.length === 0) {
+    text = `<strong>${COUNT_WORDS[up.length]} ${plural(up.length)}</strong> ${up.length === 1 ? "is" : "are"} up tonight, but clouds will likely hide ${up.length === 1 ? "it" : "them"}.`;
+  } else {
+    text = `<strong>${COUNT_WORDS[clear.length]} ${plural(clear.length)}</strong> you can see with your eyes tonight. Clouds will likely hide ${listWords(hidden)}.`;
+  }
+  const moonText = tonight.moonStretches.length
+    ? "The Moon is up too."
+    : "The Moon stays too low to see after dark.";
+  document.getElementById("summary").innerHTML = `${text} ${moonText}`;
+}
+
 function renderTonight(now) {
-  const { night, planets, moonStretches } = planetsForNight(now);
+  const tonight = planetsForNight(now);
+  const { night, planets, moonStretches } = tonight;
   const summary = document.getElementById("summary");
   const rows = document.getElementById("rows");
   if (!night) {
     summary.textContent = "The sky does not get dark enough tonight to see the planets.";
-    return;
+    return tonight;
   }
 
   const span = night.end - night.start;
   const pct = (date) => Math.min(100, Math.max(0, ((date - night.start) / span) * 100));
 
-  // Summary sentence
-  const visible = planets.filter((p) => p.nakedEye && p.up);
-  const plural = visible.length === 1 ? "planet" : "planets";
-  const moonText = moonStretches.length
-    ? "The Moon is up too."
-    : "The Moon stays too low to see after dark.";
-  summary.innerHTML = `<strong>${COUNT_WORDS[visible.length]} ${plural}</strong> you can see with your eyes tonight. ${moonText}`;
+  updateSummary(tonight, []);
 
   document.getElementById("dusk").textContent = `Dark from ${formatTime(night.start)}`;
   document.getElementById("dawn").textContent = `Light again at ${formatTime(night.end)}`;
@@ -54,7 +74,7 @@ function renderTonight(now) {
     }
 
     const note = body.telescope ? `<span class="scope-tag">${body.telescope}</span>` : "";
-    return `<li class="row${body.nakedEye ? "" : " scope"}${body.isMoon ? " moon-row" : ""}" style="${colorStyle(body.name)}">
+    return `<li class="row${body.nakedEye ? "" : " scope"}${body.isMoon ? " moon-row" : ""}" data-name="${body.name}" style="${colorStyle(body.name)}">
       <span class="row-name">${body.name}${note}</span>
       <span class="track">
         ${bars}${best}${label}
@@ -76,4 +96,5 @@ function renderTonight(now) {
   document.getElementById("quiet").textContent = missing.length
     ? `${missing.length === 1 ? "The planet" : "The planets"} not visible after dark tonight: ${missing.join(", ")}`
     : "";
+  return tonight;
 }

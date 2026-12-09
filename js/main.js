@@ -7,6 +7,7 @@
       "The sky calculations could not load. Please refresh the page.";
     return;
   }
-  renderTonight(now);
+  const tonight = renderTonight(now);
   buildMonth(now);
+  addWeather(tonight);
 })();

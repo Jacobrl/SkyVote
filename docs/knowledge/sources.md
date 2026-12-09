@@ -66,6 +66,7 @@ planets table were read on 2026-12-09.
 | `nws-terms` | Forecast Terms | National Weather Service | https://www.weather.gov/ppg/forecast_terms |
 | `astronomy-engine` | Astronomy Engine | Don Cross (GitHub: cosinekitty) | https://github.com/cosinekitty/astronomy |
 | `jpl-horizons` | Horizons System (API) | NASA Jet Propulsion Laboratory | https://ssd.jpl.nasa.gov/api/horizons.api |
+| `nws-privacy` | Privacy Policy | National Weather Service | https://www.weather.gov/privacy |
 | `nasa-stargaze` | How to Find Good Places to Stargaze | NASA Science | https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/ |
 | `nps-stargaze` | Stargaze | National Park Service | https://www.nps.gov/subjects/nightskies/stargaze.htm |
 | `time-stargaze` | Best Destinations for Stargazing | TIME (from Travel + Leisure) | https://time.com/3817322/best-destinations-stargazing/ |
@@ -131,3 +132,7 @@ planets table were read on 2026-12-09.
   the horizon. Below the horizon the two differ by up to about 0.4
   degrees because they bend light differently there, which does not
   affect the card.
+- **`nws-privacy`**: Used for the privacy page: what the National
+  Weather Service logs for each request (date and time, IP address,
+  browser and operating system type, and more). The page does not mention
+  api.weather.gov by name, so we assume its general policy covers the API.
