@@ -24,6 +24,8 @@ What the first version of SkyVote must do. Phase one covers full moons only.
 7. **Original stories.** Moon name stories written in my own words, with sources credited.
    - *Done when:* every story is my own writing, not copied, and credits at least one source.
 
+**How full Moons are named** (from The Old Farmer's Almanac and Royal Museums Greenwich): each full Moon takes its month's traditional name, except that the full Moon closest to the September equinox is the Harvest Moon, the next one is the Hunter's Moon, and a second full Moon in one calendar month (Seattle time) is a Blue Moon. Stories say plainly where sources disagree or where a name is not Native American in origin.
+
 ## Content rules
 
 - **Astronomy, not astrology.** All facts must be scientifically accurate.

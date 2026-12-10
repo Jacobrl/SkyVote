@@ -140,3 +140,42 @@ planets table were read on 2026-12-09.
   Weather Service logs for each request (date and time, IP address,
   browser and operating system type, and more). The page does not mention
   api.weather.gov by name, so we assume its general policy covers the API.
+
+## Moon names
+
+Pages in this table were read on 2026-12-10.
+
+| ID | Title | Publisher | URL |
+|---|---|---|---|
+| `almanac` | Full Moon Names for 2026 | The Old Farmer's Almanac | https://www.almanac.com/content/full-moon-names |
+| `history` | How Full Moons Got Their Names | History.com | https://www.history.com/articles/full-moons-naming-native-american |
+| `rmg` | What are the names of the full moons throughout the year? | Royal Museums Greenwich | https://www.rmg.co.uk/stories/topics/what-are-names-full-moons-throughout-year |
+
+### Notes on each Moon names source
+
+- **`almanac`**: Article by Catherine Boeckmann (dated 2026-08-27). Used
+  for each month's name and reason, the people it credits for each name,
+  Jonathan Carver recording names in the 1760s, the Harvest Moon rule
+  (closest full Moon to the September equinox; September's becomes the
+  Corn Moon when the Harvest Moon falls in October), the Blue Moon
+  definitions, and Wolf Moon most likely coming from Europe. **Left
+  out:** most of its long lists of other names per month, and reader
+  comments. Its main text says Blue Moons come about every 2.5 years; an
+  editors' reply in the comments says about every 33 months.
+- **`history`**: Article by Dave Roos (published 2026-06-26, updated
+  2026-06-29). Used for Native peoples naming lunar months rather than
+  full Moons, Carver's 1778 book as the source of most modern names (and
+  that it is unclear where he got them), Peter Jones recording Ojibwe
+  month names in 1861, The Old Farmer's Almanac first printing a full
+  list in 1964, and Wolf Moon most likely coming from Europe. **Left
+  out:** its linked pages, which were not read. It does not mention the
+  Maine Farmers' Almanac, so the common claim that the names came from
+  that almanac in the 1930s is not used.
+- **`rmg`**: No author or date shown. Used for the Harvest Moon helping
+  farmers work late, the Hunter's Moon being the full Moon after the
+  Harvest Moon, the two Beaver Moon explanations and both Blue Moon
+  definitions. **Left out:** its statement that the names in general
+  came from Native American culture is broader than the other two
+  sources, so the site follows the other two where they differ.
+- **Not used:** a NASA page on Moon names. The two NASA URLs tried
+  returned "not found", so nothing from NASA is used for names.

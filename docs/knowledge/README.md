@@ -9,6 +9,8 @@ sources behind each answer.
 - `sources.md`: every website used for SkyVote, with what was used and
   what was left out.
 - `moon-phases.md`: fact cards about the Moon's phases.
+- `moon-names.md`: fact cards about traditional full Moon names and
+  the rules for the Harvest, Hunter's and Blue Moons.
 - `planets.md`: fact cards about seeing planets in the night sky, and
   what cloud forecast words mean.
 

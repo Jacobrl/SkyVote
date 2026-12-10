@@ -586,11 +586,34 @@ footer p {
 
 .fm-list li {
   display: flex;
+}
+
+.fm-list button {
+  display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
   padding: 0.5rem 0.6rem;
   border-radius: 0.6rem;
   background: var(--night-raised);
   border: 1px solid transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fm-list button:hover {
+  border-color: var(--line);
+}
+
+.fm-list button:focus-visible {
+  outline: 2px solid var(--moon);
+  outline-offset: 2px;
+}
+
+.fm-list button[aria-pressed="true"] {
+  background: var(--twilight);
 }
 
 .fm-date {
@@ -598,18 +621,65 @@ footer p {
   font-size: 1.05rem;
 }
 
-.fm-time {
+.fm-name {
   font-size: 0.8rem;
   color: var(--muted);
-  font-variant-numeric: tabular-nums;
 }
 
-.fm-list li.is-past {
-  opacity: 0.5;
+.fm-list li.is-past button {
+  opacity: 0.55;
 }
 
-.fm-list li.is-next {
+.fm-list li.is-next button {
   border-color: var(--moon);
+}
+
+.next-name {
+  margin: 0.25rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  color: var(--moon);
+}
+
+.fm-hint {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.fm-story {
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: 0.75rem;
+  background: var(--night-raised);
+}
+
+.fm-story h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: var(--moon);
+}
+
+.fm-story p {
+  margin: 0.5rem 0 0;
+  max-width: 38rem;
+}
+
+.fm-story .fm-story-date,
+.fm-sources {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+details.name-origins p {
+  max-width: 38rem;
+  font-size: 0.95rem;
+}
+
+details.name-origins p.fm-sources {
+  font-size: 0.85rem;
 }
 
 @media (max-width: 52rem) {

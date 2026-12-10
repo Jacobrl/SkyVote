@@ -51,13 +51,31 @@
           <svg viewBox="-22 -22 44 44" class="moon big-moon" aria-hidden="true" focusable="false"><circle r="20" class="moon-lit"/></svg>
           <div>
             <h2 id="next-title">Next full Moon</h2>
+            <p class="next-name" id="next-name"></p>
             <p class="next-date" id="next-date"></p>
             <p class="countdown" id="countdown"></p>
           </div>
         </div>
         <div class="year-list">
           <h2 id="fm-title">Full Moons this year</h2>
+          <p class="fm-hint">Pick a full Moon to read where its name comes from.</p>
           <ol class="fm-list" id="fm-list"></ol>
+          <div class="fm-story" id="fm-story" aria-live="polite"></div>
+          <details class="tips name-origins">
+            <summary>Where the names come from</summary>
+            <p>
+              Most of these names are English versions of names that Native peoples of North America
+              gave to each lunar month, not to the full Moon alone. Names changed from people to people
+              and place to place. Many were written down by colonists, such as the explorer Jonathan
+              Carver in 1778, and The Old Farmer's Almanac first printed a full list in 1964. A few names,
+              like the Wolf Moon, most likely came from Europe.
+            </p>
+            <p class="fm-sources">
+              Sources: <a href="https://www.almanac.com/content/full-moon-names">The Old Farmer's Almanac</a>,
+              <a href="https://www.history.com/articles/full-moons-naming-native-american">History.com</a> and
+              <a href="https://www.rmg.co.uk/stories/topics/what-are-names-full-moons-throughout-year">Royal Museums Greenwich</a>.
+            </p>
+          </details>
         </div>
       </section>
 
@@ -87,6 +105,10 @@
         <a href="https://aa.usno.navy.mil/faq/RST_defs">US Naval Observatory</a>.
         Moon phase explanations are written in our own words, based on
         <a href="https://www.britannica.com/science/lunar-phases">Britannica</a>.
+        Full Moon names and stories are written in our own words, based on
+        <a href="https://www.almanac.com/content/full-moon-names">The Old Farmer's Almanac</a>,
+        <a href="https://www.history.com/articles/full-moons-naming-native-american">History.com</a> and
+        <a href="https://www.rmg.co.uk/stories/topics/what-are-names-full-moons-throughout-year">Royal Museums Greenwich</a>.
       </p>
       <p>
         Cloud forecast:
@@ -101,6 +123,7 @@
   <script src="js/tonight.js"></script>
   <script src="js/calendar.js"></script>
   <script src="js/weather.js"></script>
+  <script src="js/moonnames.js"></script>
   <script src="js/fullmoons.js"></script>
   <script src="js/main.js"></script>
 </body>
